@@ -77,19 +77,21 @@ nav {
   text-decoration: none;
 }
 .nav-logo-mark {
-  width: 44px; height: 44px; border-radius: 10px;
+  width: 48px; height: 48px; border-radius: 12px;
   background:
     linear-gradient(180deg, rgba(30,58,138,0.22) 0%, rgba(13,17,23,0.08) 100%);
-  border: 1px solid rgba(201,146,42,0.42);
-  box-shadow: inset 0 0 0 1px rgba(242,237,228,0.04), 0 6px 18px rgba(0,0,0,0.18);
+  border: 1px solid rgba(201,146,42,0.48);
+  box-shadow:
+    inset 0 0 0 1px rgba(242,237,228,0.04),
+    0 8px 20px rgba(0,0,0,0.2);
   display: flex; align-items: center; justify-content: center;
   overflow: hidden; flex-shrink: 0;
-  padding: 2px;
+  padding: 3px;
 }
 .nav-logo-mark img {
   width: 100%; height: 100%;
   display: block; object-fit: contain; object-position: center;
-  transform: none;
+  transform: scale(1.08);
 }
 .nav-logo-text {
   font-family: 'DM Sans', sans-serif;
@@ -672,7 +674,9 @@ footer {
 }
 .footer-logo-mark {
   width: 36px; height: 36px; border-radius: 8px;
-  background: linear-gradient(180deg, var(--gold-l) 0%, var(--gold) 100%);
+  background:
+    linear-gradient(180deg, rgba(30,58,138,0.22) 0%, rgba(13,17,23,0.08) 100%);
+  border: 1px solid rgba(201,146,42,0.42);
   display: flex; align-items: center; justify-content: center;
   font-family: 'Playfair Display', serif; font-weight: 900; font-size: 18px; color: var(--bg);
 }
